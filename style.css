@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eef5;
+    padding: 30px;
+    color: #333;
+}
+
+.cv {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+/* LEFT SIDE */
+
+.left {
+    background: #12345a;
+    color: white;
+    padding: 30px 22px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.profile h2 {
+    margin-top: 15px;
+    font-size: 23px;
+}
+
+.profile p {
+    color: #c7d9ed;
+    margin-top: 7px;
+}
+
+.left h3 {
+    border-bottom: 2px solid #5da9e9;
+    padding-bottom: 8px;
+    margin: 25px 0 15px;
+}
+
+.left p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.left ul {
+    padding-left: 20px;
+}
+
+.left li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    padding: 40px 30px;
+}
+
+.right h1 {
+    color: #12345a;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #4285bd;
+    margin-bottom: 25px;
+}
+
+.section {
+    margin-bottom: 28px;
+}
+
+.section h2 {
+    color: #12345a;
+    border-bottom: 2px solid #4285bd;
+    padding-bottom: 9px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.section p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.item {
+    margin-bottom: 18px;
+}
+
+.item h3 {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.item span {
+    color: #4285bd;
+    font-size: 13px;
+    display: block;
+    margin-bottom: 7px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #e4effa;
+    color: #12345a;
+    padding: 9px 13px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .cv {
+        grid-template-columns: 1fr;
+    }
+
+    .right {
+        padding: 25px 20px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+        max-width: 100%;
+    }
+}
